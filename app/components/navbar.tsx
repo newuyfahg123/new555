@@ -13,6 +13,7 @@ export default function Navbar() {
           <Link href="/grade">คำนวณเกรด</Link>
           <Link href="/bmi">คำนวณBMI</Link>
           <Link href="/test">ทดสอบ</Link>
+          <Link href="Multiplication">แม่สูตรคูณ</Link>
         </div>
       </nav>
     </div>
